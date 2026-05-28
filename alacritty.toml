@@ -1,0 +1,19 @@
+[general]
+import = [
+    "~/.config/alacritty/themes/themes/tokyo_night.toml"
+]
+
+[window]
+
+padding = { x = 10, y = 10 }
+opacity = 0.9
+
+[font]
+
+size = 10
+
+#normal = { family = "CaskaydiaCove NFM", style = "Regular" }
+normal = { family = "Lilex Nerd Font Mono", style = "Regular" }
+[cursor]
+
+style = {shape = "Beam",blinking = "Always"}
